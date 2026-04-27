@@ -1,0 +1,35 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container-galeria{
+    display: column;
+    column-count: 6;
+
+}
+
+.foto{
+    width: 100%;
+}
+
+.container-pesquisa{
+    display: flex;
+}
+
+.container-pesquisa input{
+    flex-grow: 1;
+    padding: 12px;
+    font-size: 32px;
+}
+
+body{
+    background-color: black;
+    margin-top: 30px;
+}
+
+.container-pesquisa button{
+    padding: 12px;
+    font-size: 32px;
+}
